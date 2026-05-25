@@ -5,21 +5,13 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="1a61dd4e-546c-495f-b67e-665f4b53fa4d" name="Changes" comment="init comit">
-      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/POE Class.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/POE Class/Login.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/POE Class/LoginTest.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/POE Class/Main.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/POE Class/Registration.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/POE Class/RegistrationTest.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/Login.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/Main.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/Registration.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/test/LoginTest.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/test/RegistrationTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/libraries/json_20251224_jar.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Message.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test/MessageTest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/POE Class.iml" beforeDir="false" afterPath="$PROJECT_DIR$/POE Class.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/POE Class/Main.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/POE Class/Main.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Main.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -37,18 +29,18 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
-  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
-  "lastFilter": {
-    "state": "OPEN",
-    "assignee": "Alizwambawu23"
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;Alizwambawu23&quot;
   }
-}]]></component>
-  <component name="GithubPullRequestsUISettings"><![CDATA[{
-  "selectedUrlAndAccountId": {
-    "url": "https://github.com/Alizwambawu23/POEWEB.git",
-    "accountId": "977187f5-7599-4826-8901-a691931e7b30"
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/Alizwambawu23/POEWEB.git&quot;,
+    &quot;accountId&quot;: &quot;977187f5-7599-4826-8901-a691931e7b30&quot;
   }
-}]]></component>
+}</component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 2
 }</component>
@@ -61,6 +53,7 @@
   "keyToString": {
     "Application.Login.executor": "Run",
     "Application.Main.executor": "Run",
+    "Application.Message.executor": "Run",
     "Application.Password.executor": "Run",
     "Application.Registration.executor": "Run",
     "Downloaded.Files.Path.Enabled": "false",
@@ -72,6 +65,7 @@
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
     "RunOnceActivity.git.unshallow": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
     "com.intellij.testIntegration.createTest.CreateTestDialog.defaultLibrary": "JUnit5",
     "com.intellij.testIntegration.createTest.CreateTestDialog.defaultLibrarySuperClass.JUnit5": "",
     "create.test.in.the.same.root": "true",
@@ -79,6 +73,9 @@
     "kotlin-language-version-configured": "true",
     "last_directory_selection": "C:/Users/Student/IdeaProjects/POE Class/test",
     "onboarding.tips.debug.path": "C:/Users/Student/IdeaProjects/POE Class/src/Main.java",
+    "project.structure.last.edited": "Libraries",
+    "project.structure.proportion": "0.0",
+    "project.structure.side.proportion": "0.0",
     "settings.editor.selected.configurable": "org.jetbrains.plugins.github.ui.GithubSettingsConfigurable"
   }
 }]]></component>
@@ -98,6 +95,15 @@
       <option name="presentableId" value="Default" />
       <updated>1773737890491</updated>
     </task>
+    <task id="LOCAL-00001" summary="init comit">
+      <option name="closed" value="true" />
+      <created>1776112689981</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1776112689981</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
