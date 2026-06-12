@@ -46,6 +46,7 @@ public class Message {
                     System.out.println("This feature is coming soon, please stay tuned.");
                     break;
 
+
                 case 2:
                     System.out.println("You selected: Send QuickChat");
                     String recipient = "";
